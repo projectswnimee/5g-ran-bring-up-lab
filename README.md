@@ -2,6 +2,16 @@
 
 A single-cell 5G standalone lab on Windows and WSL 2. The software UE uses the prototype 5G SA mode of srsRAN 4G. ZeroMQ carries IQ samples over loopback TCP, so the lab needs no physical radio or SIM.
 
+For a first replay, follow the [hands-on practice guide](PRACTICE.md). It pairs each manual check with the 5G procedure it verifies.
+
+| Folder | Contents |
+| --- | --- |
+| [`config/`](config) | gNodeB configuration and UE template |
+| [`scripts/`](scripts) | Environment setup, pinned builds, core startup, and local test server |
+| [`traces/`](traces) | Sanitized output from the manual user-plane replay |
+| [`evidence/`](evidence) | Baseline, fault, recovery, and environment checks |
+| [`multi-ue-setup/`](multi-ue-setup) | Follow-on exercise plan for a future multi-UE run |
+
 ```text
 srsUE <===== ZeroMQ IQ over TCP =====> srsRAN Project gNodeB
                                              |       |
