@@ -1,10 +1,10 @@
 # Environment verification
 
-Checks captured on 2026-12-07 in the dedicated Ubuntu 22.04.5 LTS WSL 2 instance.
+Checks captured on 2026-12-07 in the dedicated Ubuntu 22.04.5 LTS WSL 2 instance. //use code block of wsl -l -v that resulting our current WSL environments and inside that we can see the RAN-LAB-2204 as version 2 which means WSL 2 and then use lsb_release -ds to see the version of ubuntu//
 
 | Check | Observed |
 | --- | --- |
-| Init process | `systemd` |
+| Init process | `systemd`// use the code block of ps -p 1 -o comm=  that results systemd which means we have service manager that need to run the things such as open5gs and Mongodb // |
 | TUN | Created `lab-test-tun` in a temporary network namespace |
 | SCTP | Bound and listened on loopback in the temporary namespace |
 | Open5GS N2 | `127.0.0.5:38412`, SCTP listener owned by `open5gs-amfd` |
